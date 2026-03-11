@@ -1,0 +1,18 @@
+# 律师文件脱敏程序 - Python 依赖
+
+# 文档处理
+python-docx>=0.8.11          # Word文档处理
+PyMuPDF>=1.23.0              # PDF修改 (fitz)
+Pillow>=10.0.0               # 图像处理
+
+# NLP和文本处理
+jieba>=0.42.1                # 中文分词
+regex>=2023.0.0              # 增强正则表达式
+
+# GUI框架
+PyQt5>=5.15.9                # GUI框架
+PyQt5-Qt5>=5.15.2            # Qt核心
+PyQt5-sip>=12.13.0           # SIP绑定
+
+# 工具库
+loguru>=0.7.0                # 日志记录
